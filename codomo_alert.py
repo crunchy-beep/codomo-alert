@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 # ---------------- settings you can change ----------------
 CITY = "eindhoven"        # as written in the Codomo web address
-MAX_TOTAL = 750           # rent + service costs, euros per month
+MAX_TOTAL = 900           # rent + service costs, euros per month
 COUNT_ALLOWANCE = True    # also alert if only the housing allowance brings
                           # the home under MAX_TOTAL
 MAX_ALLOWANCE = 300       # rough ceiling if you're under 21; Codomo's listed
